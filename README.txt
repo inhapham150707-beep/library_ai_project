@@ -32,10 +32,7 @@ CHỨC NĂNG
 - AI tìm kiếm: tách từ khóa + đồng nghĩa + chấm điểm (api/search.php); tùy chọn bật Gemini
 - Thống kê: số sách, lượt mượn, người dùng, biểu đồ, xuất CSV (admin/index.php)
 
-BẬT GEMINI (tùy chọn): đặt biến môi trường GEMINI_API_KEY cho Apache, bật PHP cURL, khởi động lại WAMP.
-Không có key thì AI nội bộ vẫn hoạt động.
 
-LƯU Ý: Bản demo học tập, chưa phải production (thiếu rate limiting, log, kiểm thử).
 
 TÍNH NĂNG NÂNG CẤP
 - Trả sách theo tình trạng: Bình thường / Hư hỏng (bồi thường) / Mất sách (bồi thường theo giá, giảm tổng số sách)

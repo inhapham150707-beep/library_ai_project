@@ -1,0 +1,1 @@
+<footer class="footer">SMART LIBRARY · Website quản lý thư viện PHP + MySQL · Đồ án học tập</footer><script src="<?= $base??'' ?>assets/lightbox.js"></script><script src="<?= $base??'' ?>assets/upload.js"></script></body></html>
